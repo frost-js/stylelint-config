@@ -27,16 +27,20 @@ The shared config supports both CSS and SCSS. SCSS-specific rules are applied to
 
 ## Compatibility
 
-- Node `^20.19.0 || ^22.13.0 || >=24`
+- Node: `^20.19.0 || ^22.13.0 || >=24`
 - Stylelint: `^17.6.0`
 - File types: CSS and SCSS
 
 ## Development
 
+Install dependencies with `npm ci`.
+
 ```bash
 npm test
 npm run lint
 ```
+
+`npm test` checks the CSS and SCSS smoke fixtures against the shared config.
 
 ## License
 
