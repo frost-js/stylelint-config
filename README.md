@@ -40,7 +40,7 @@ npm test
 npm run lint
 ```
 
-`npm test` checks the CSS and SCSS smoke fixtures against the shared config.
+`npm test` checks valid CSS and SCSS fixtures and verifies the expected rule IDs for invalid fixtures.
 
 ## License
 
