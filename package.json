@@ -38,13 +38,14 @@
     },
     "dependencies": {
         "@stylistic/stylelint-config": "^5.0.0",
-        "stylelint-config-recess-order": "^7.8.0",
+        "stylelint-config-recess-order": "^7.10.2",
         "stylelint-config-standard": "^40.0.0",
         "stylelint-config-standard-scss": "^17.0.0"
     },
     "devDependencies": {
         "@fr0st/eslint-config": "^6.0.1",
-        "stylelint": "^17.15.0"
+        "eslint": "^10.16.0",
+        "stylelint": "^17.16.0"
     },
     "peerDependencies": {
         "stylelint": "^17.6.0"
