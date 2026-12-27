@@ -1,3 +1,26 @@
+import { defineStylistic } from '@stylistic/stylelint-config';
+
+const stylisticRules = {
+    'at-rule-name-space-after': 'always',
+    'at-rule-semicolon-space-before': 'never',
+    'block-closing-brace-empty-line-before': null,
+    'block-closing-brace-newline-after': null,
+    'block-opening-brace-space-before': null,
+    'declaration-block-semicolon-newline-before': 'never-multi-line',
+    'indentation': 4,
+    'max-empty-lines': 2,
+    'max-line-length': null,
+    'number-leading-zero': 'never',
+    'selector-list-comma-newline-before': 'never-multi-line',
+    'selector-list-comma-space-after': 'always-single-line',
+    'selector-list-comma-space-before': 'never-single-line',
+    'string-quotes': 'double',
+    'unicode-bom': 'never',
+    'value-list-comma-newline-after': 'never-multi-line',
+    'value-list-comma-newline-before': 'never-multi-line',
+    'value-list-comma-space-after': 'always-single-line',
+};
+
 export default {
     extends: [
         'stylelint-config-standard',
@@ -8,24 +31,7 @@ export default {
     reportInvalidScopeDisables: true,
     reportNeedlessDisables: true,
     rules: {
-        '@stylistic/at-rule-name-space-after': 'always',
-        '@stylistic/at-rule-semicolon-space-before': 'never',
-        '@stylistic/block-closing-brace-empty-line-before': null,
-        '@stylistic/block-closing-brace-newline-after': null,
-        '@stylistic/block-opening-brace-space-before': null,
-        '@stylistic/declaration-block-semicolon-newline-before': 'never-multi-line',
-        '@stylistic/indentation': 4,
-        '@stylistic/max-empty-lines': 2,
-        '@stylistic/max-line-length': null,
-        '@stylistic/number-leading-zero': 'never',
-        '@stylistic/selector-list-comma-newline-before': 'never-multi-line',
-        '@stylistic/selector-list-comma-space-after': 'always-single-line',
-        '@stylistic/selector-list-comma-space-before': 'never-single-line',
-        '@stylistic/string-quotes': 'double',
-        '@stylistic/unicode-bom': 'never',
-        '@stylistic/value-list-comma-newline-after': 'never-multi-line',
-        '@stylistic/value-list-comma-newline-before': 'never-multi-line',
-        '@stylistic/value-list-comma-space-after': 'always',
+        ...defineStylistic({ rules: stylisticRules }),
         'alpha-value-notation': null,
         'at-rule-empty-line-before': null,
         'color-function-alias-notation': null,
@@ -76,6 +82,7 @@ export default {
                 'stylelint-config-recess-order',
             ],
             rules: {
+                ...defineStylistic({ rules: stylisticRules, syntax: 'scss' }),
                 'declaration-property-value-no-unknown': null,
                 'no-invalid-position-at-import-rule': null,
                 'scss/at-extend-no-missing-placeholder': null,
