@@ -5,7 +5,7 @@
 [![npm downloads](https://img.shields.io/npm/dm/%40fr0st/stylelint-config?style=flat-square)](https://www.npmjs.com/package/@fr0st/stylelint-config)
 [![license](https://img.shields.io/github/license/frost-js/stylelint-config?style=flat-square)](./LICENSE)
 
-Stylelint shareable config for the *Frost* style.
+A shared Stylelint configuration for CSS and SCSS.
 
 ## Installation
 
@@ -23,7 +23,7 @@ export default {
 };
 ```
 
-The shared config supports both CSS and SCSS. SCSS-specific rules are applied to `**/*.scss`.
+The config checks declaration order, enforces four-space indentation and double quotes, and applies SCSS-specific rules to `**/*.scss`.
 
 ## Compatibility
 
@@ -33,14 +33,7 @@ The shared config supports both CSS and SCSS. SCSS-specific rules are applied to
 
 ## Development
 
-Install dependencies with `npm ci`.
-
-```bash
-npm test
-npm run lint
-```
-
-`npm test` checks valid CSS and SCSS fixtures and verifies the expected rule IDs for invalid fixtures.
+See [Contributing](./CONTRIBUTING.md) for setup, linting and test instructions.
 
 ## License
 
