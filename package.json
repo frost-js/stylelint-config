@@ -1,6 +1,6 @@
 {
     "name": "@fr0st/stylelint-config",
-    "version": "5.0.0",
+    "version": "5.0.1",
     "description": "Stylelint shareable config for the Frost style.",
     "keywords": [
         "code",
@@ -43,7 +43,7 @@
         "stylelint-config-standard-scss": "^18.0.0"
     },
     "devDependencies": {
-        "@fr0st/eslint-config": "^7.0.0",
+        "@fr0st/eslint-config": "^7.0.1",
         "eslint": "^10.17.0",
         "stylelint": "^18.3.0"
     },
